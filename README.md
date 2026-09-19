@@ -1,54 +1,72 @@
-# Laboratorio 1 — [Nombre del equipo]
+# Laboratorio 2: Visualización de datos - ODD
 
-> Repo creado a partir del template de la cátedra para el Laboratorio 1: *Python for Data Analysis* (3rd Ed).
+## 📌 Datos del Equipo
 
-## 📌 Datos del equipo
-
-- **Equipo:** `<nombre-equipo>`
-- **Capítulo(s) asignado(s):** `<capítulo y tema>`
-- **Integrantes:** `<nombre1>`, `<nombre2>`, `<nombre3>`, `<nombre4>`
+- **Nombre:** ODD (O'Reilly-Driven Decision)
+- **Integrantes:**
+    - Araujo, Sabrina
+    - Ferrazzano, Agustín
+    - Kozak Riehme, Paula
+    - Leconte, Santiago
+    - Rodríguez Scornik, Matías
 
 ## 🎯 Objetivos de la clase
 
-_Completar: qué conceptos del capítulo se van a explicar y qué se espera que el resto de la clase se lleve al terminar._
+Al finalizar la clase, el resto de los equipos va a poder:
 
-- Objetivo 1
-- Objetivo 2
-- Objetivo 3
+- Distinguir las fluctuaciones observadas de una tendencia subyacente y explicar cuándo conviene mostrar ambas.
+- Comparar promedios móviles y otros métodos de suavizado, reconociendo cómo la ventana o los parámetros modifican el resultado.
+- Elegir una forma de representar tendencias acorde con los datos y justificar sus escalas, unidades y límites de interpretación.
+- Reconocer cuándo un gráfico de tendencias resulta *ugly*, *bad* o *wrong* y explicar cómo corregirlo.
+
+Aplicaremos estos criterios a Properati Argentina. Antes de graficar, verificaremos qué representa cada registro, cómo se distribuyen las fechas y qué cambios de composición o valores faltantes podrían alterar la lectura de la tendencia. Si derivamos columnas, combinamos fuentes o usamos datos sintéticos, documentaremos su origen y propósito.
+
+## Criterios de visualización
+
+Para cada visualización seleccionada mostraremos cuatro versiones de la misma figura:
+
+| Versión | Qué muestra |
+| --- | --- |
+| **Ideal** | Comunica el hallazgo con escalas, unidades y contexto adecuados. |
+| **Ugly** | Conserva la información, pero presenta problemas estéticos. |
+| **Bad** | Dificulta o sesga la interpretación de los datos. |
+| **Wrong** | Representa los datos de forma objetivamente incorrecta. |
+
+Explicaremos por qué elegimos cada gráfico, qué se puede interpretar de él y por qué sus otras versiones fallan. Priorizaremos pocas figuras bien justificadas sobre un catálogo de gráficos.
+
+## 🗂️ Datos y preparación
+
+El dataset reúne publicaciones de propiedades en venta y alquiler en Argentina. Incluye información como precio, superficie, ubicación y tipo de propiedad, que permite comparar segmentos del mercado inmobiliario y explorar cómo cambian sus valores en el tiempo. Cada registro corresponde a una publicación, por lo que las tendencias que mostremos describirán los avisos disponibles en los datos y no necesariamente todas las operaciones inmobiliarias realizadas.
+
+- **Dataset:** [Properati Argentina Dataset](https://www.kaggle.com/datasets/alejandroczernikier/properati-argentina-dataset), el mismo utilizado en el Lab 1.
+- **Preparación:** [notebooks/limpieza_properati.ipynb](notebooks/limpieza_properati.ipynb).
+- **Período, variables elegidas y criterios de limpieza:**
 
 ## 📂 Estructura del repositorio
 
-```
+```text
 .
 ├── notebooks/
-│   ├── demo_<equipo>.ipynb        # Notebook demostrativo 
-│   └── ejercicios_<equipo>.ipynb  # Ejercicios guiados para el resto de la clase
-├── slides/
-│   └── slides_<equipo>.pdf        # 3-5 láminas máx (ideas clave, gotchas, anti-patrones)
-├── data/
-│   └── <dataset usado, o link/instrucciones de descarga>
+│   ├── limpieza_properati.ipynb   # Preparación de los datos
+│   └── demo_equipo.ipynb          # Análisis y visualizaciones
 ├── requirements.txt
 └── README.md
 ```
 
-## 🗂️ Dataset usado
-
-- **Nombre / fuente:** `<link o nombre del dataset>`
-- **Descripción tipo escenario o situación hipotetica que se usa para el análisis** `<breve justificación>`
-- ⚠️ Recordatorio: no solo replicar 1 a 1 los ejemplos del libro.
-
 ## ▶️ Cómo ejecutar
 
-1. Usa este repo de template
-2. Trabajan como equipo dentro del repo --> siguiendo las prácticas y estrategias que definan en su alianza
-3. Equipo agrega las indicaciones pertinentes para uso del repo completo
+1. Clonar este repositorio y abrir una terminal en su carpeta.
+2. Crear y activar un entorno virtual de Python.
+3. Instalar las dependencias con `pip install -r requirements.txt`.
+4. Abrir Jupyter y ejecutar primero el notebook de limpieza y luego el principal.
 
-## 🧩 Ejercicio para el resto de la clase
+Las instrucciones para obtener los datos y cualquier paso adicional de ejecución se completarán cuando queden definidos en los notebooks.
 
-_Completar: breve descripción de la actividad que dejan para que los demás equipos resuelvan (puede ser la notebook de ejercicios o preguntas de certificación relacionadas al capítulo)._
+## 🧩 Hallazgos y decisiones
 
+justificacion de la eleccion de la tecnica
 
-## 🙌 Créditos
+## 🙌 Referencias
 
-- Libro base: *Python for Data Analysis, 3rd Edition* — Wes McKinney, O'Reilly.
-- Dataset: `<créditos del dataset si corresponde>`
+- Wilke, Claus O. (2019). *Fundamentals of Data Visualization: A Primer on Making Informative and Compelling Figures*. O’Reilly Media. [Versión en línea](https://clauswilke.com/dataviz/).
+- [Properati Argentina Dataset](https://www.kaggle.com/datasets/alejandroczernikier/properati-argentina-dataset) — Alejandro Czernikier (Kaggle). Versión utilizada pendiente de documentar.
