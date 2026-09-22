@@ -5,7 +5,7 @@
 - **Nombre:** ODD (O'Reilly-Driven Decision)
 - **Integrantes:**
     - Araujo, Sabrina
-    - Ferrazzano, Agustín
+    - Ferrazzano, Máximo Agustín
     - Kozak Riehme, Paula
     - Leconte, Santiago
     - Rodríguez Scornik, Matías
